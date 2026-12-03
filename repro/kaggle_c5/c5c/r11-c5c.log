@@ -1,0 +1,37 @@
+[{"stream_name":"stdout","time":0.924718818,"data":"unpacked {'zoo_ref.py': '7c56f99df869', 'gvox/__init__.py': 'e3b0c44298fc', 'gvox/zoo_env.py': '0bbf437f093e', 'gvox/zoo_t.py': '4160fcad7215', 'gvox/m1_agents.py': '4578e25b3bc1', 'gvox/f2_agents.py': '7fb998caad94', 'train_m1.py': '174693b2be81', 'eval_m1.py': '9d8813254ab7', 'eval_jepa.py': '19cd72a48ddb', 'train_c5.py': '8c01da0fb171', 'eval_c5.py': 'f365e384e61d'}\n"}
+,{"stream_name":"stdout","time":0.979652822,"data":"Thu Dec  3 05:04:10 2026       \n"}
+,{"stream_name":"stdout","time":0.979668291,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":0.979671404,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":0.979673829,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":0.979676155,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":0.979678449,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":0.979680808,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":0.979683086,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.030722486,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.030743918,"data":"| N/A   53C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.030776578,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.030781149,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.030785281,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.030788792,"data":"| N/A   57C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.030792449,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.030796022,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.031517139,"data":"\n"}
+,{"stream_name":"stdout","time":1.031534318,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.031539043,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.031542833,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.031588037,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.031593689,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.033121919,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.033137404,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2616.215032774,"data":"train_c5.py --kind jepa --w 1.0 --out runs/r11/c5/sep_w1 --seeds 10 --steps 50e6 --sep_opt 1 rc 0 2615 s\n"}
+,{"stream_name":"stdout","time":2660.140267182,"data":"eval_c5.py eval runs/r11/c5/sep_w1 rc 0 44 s\n"}
+,{"stream_name":"stdout","time":5260.593839093,"data":"train_c5.py --kind jepa --w 0.1 --out runs/r11/c5/sep_w01 --seeds 10 --steps 50e6 --sep_opt 1 rc 0 2600 s\n"}
+,{"stream_name":"stdout","time":5304.732210645,"data":"eval_c5.py eval runs/r11/c5/sep_w01 rc 0 44 s\n"}
+,{"stream_name":"stdout","time":5304.732265022,"data":"PHASE DONE c5c\n"}
+,{"stream_name":"stderr","time":5306.757698459,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5306.757733439,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5306.976623736,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5306.976650397,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5307.739747016,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5308.607680959,"data":"[NbConvertApp] Writing 432173 bytes to __results__.html\n"}
+]

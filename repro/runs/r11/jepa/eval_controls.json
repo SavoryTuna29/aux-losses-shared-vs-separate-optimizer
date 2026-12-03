@@ -1,0 +1,494 @@
+{
+ "ppo": [
+  {
+   "held_family": 0.44699060916900635,
+   "held_combo": -0.01317722536623478,
+   "regional_comp": 0.34498029947280884,
+   "mean": 0.2595978944251935,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5235089063644409,
+   "held_combo": -0.01333321537822485,
+   "regional_comp": 0.3475165367126465,
+   "mean": 0.2858974092329542,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.460665225982666,
+   "held_combo": -0.016236500814557076,
+   "regional_comp": 0.34196722507476807,
+   "mean": 0.26213198341429234,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.38981449604034424,
+   "held_combo": -0.012859916314482689,
+   "regional_comp": 0.3456644117832184,
+   "mean": 0.24087299716969332,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.441447377204895,
+   "held_combo": -0.01456393487751484,
+   "regional_comp": 0.34478259086608887,
+   "mean": 0.25722201106448966,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5014323592185974,
+   "held_combo": -0.011188279837369919,
+   "regional_comp": 0.34595543146133423,
+   "mean": 0.2787331702808539,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4747466444969177,
+   "held_combo": -0.013286870904266834,
+   "regional_comp": 0.345367431640625,
+   "mean": 0.2689424017444253,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.584982693195343,
+   "held_combo": -0.012075087986886501,
+   "regional_comp": 0.3475427031517029,
+   "mean": 0.3068167694533865,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4467637240886688,
+   "held_combo": -0.011324695311486721,
+   "regional_comp": 0.3475753962993622,
+   "mean": 0.2610048083588481,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4992787539958954,
+   "held_combo": -0.011869085021317005,
+   "regional_comp": 0.34678924083709717,
+   "mean": 0.27806630327055853,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ],
+ "aux1": [
+  {
+   "held_family": -0.00016780395526438951,
+   "held_combo": -0.0009873568778857589,
+   "regional_comp": 0.00024922238662838936,
+   "mean": -0.0003019794821739197,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00015799893299117684,
+   "held_combo": -0.0005149153294041753,
+   "regional_comp": 0.00017965860024560243,
+   "mean": -0.00016441855404991657,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.004668599925935268,
+   "held_combo": -0.001888900063931942,
+   "regional_comp": 0.0009401689167134464,
+   "mean": 0.0012399562595722575,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0006199506460689008,
+   "held_combo": -0.002455253154039383,
+   "regional_comp": 0.0009885707404464483,
+   "mean": -0.0006955443532206118,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00020349542319308966,
+   "held_combo": -0.0006301857647486031,
+   "regional_comp": 0.00019670659094117582,
+   "mean": -0.00021232486566683897,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0004349523223936558,
+   "held_combo": -0.0018647786928340793,
+   "regional_comp": 0.0006517937872558832,
+   "mean": -0.0005493124093239506,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0002759743947535753,
+   "held_combo": -0.0013723837910220027,
+   "regional_comp": 0.0005724873044528067,
+   "mean": -0.00035862362710759044,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0004169550375081599,
+   "held_combo": -0.0015719598159193993,
+   "regional_comp": 0.0007977477507665753,
+   "mean": -0.0003970557008869946,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -6.49130015517585e-05,
+   "held_combo": -0.000279433123068884,
+   "regional_comp": 0.00011805125541286543,
+   "mean": -7.543162306925903e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00019335812248755246,
+   "held_combo": -0.0005452229524962604,
+   "regional_comp": 0.0004848169628530741,
+   "mean": -8.458803737691294e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ],
+ "aux0path": [
+  {
+   "held_family": 0.4445374608039856,
+   "held_combo": -0.012942337431013584,
+   "regional_comp": 0.3441561460494995,
+   "mean": 0.25858375647415716,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5166288018226624,
+   "held_combo": -0.012966751120984554,
+   "regional_comp": 0.34663769602775574,
+   "mean": 0.2834332489098112,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.45972660183906555,
+   "held_combo": -0.012966050766408443,
+   "regional_comp": 0.34443044662475586,
+   "mean": 0.2637303325658043,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.3233494162559509,
+   "held_combo": -0.011849215254187584,
+   "regional_comp": 0.34685710072517395,
+   "mean": 0.2194524339089791,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.43751007318496704,
+   "held_combo": -0.012453382834792137,
+   "regional_comp": 0.3434807360172272,
+   "mean": 0.25617914212246734,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4888933300971985,
+   "held_combo": -0.012704347260296345,
+   "regional_comp": 0.3464381694793701,
+   "mean": 0.27420905077209073,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4743962287902832,
+   "held_combo": -0.014230853877961636,
+   "regional_comp": 0.34499800205230713,
+   "mean": 0.2683877923215429,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.560022234916687,
+   "held_combo": -0.013194705359637737,
+   "regional_comp": 0.34567779302597046,
+   "mean": 0.29750177419433993,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5077272653579712,
+   "held_combo": -0.012358985841274261,
+   "regional_comp": 0.346829354763031,
+   "mean": 0.28073254475990933,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.44392743706703186,
+   "held_combo": -0.011633453890681267,
+   "regional_comp": 0.3455381393432617,
+   "mean": 0.2592773741732041,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ],
+ "aux01": [
+  {
+   "held_family": -0.0002625143388286233,
+   "held_combo": -0.0005889596068300307,
+   "regional_comp": 0.00025163072859868407,
+   "mean": -0.00019994773901998997,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00024728261632844806,
+   "held_combo": -0.0006793359061703086,
+   "regional_comp": 0.00043522598571144044,
+   "mean": -0.00016379751226243874,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -3.501947139739059e-05,
+   "held_combo": -0.00024605169892311096,
+   "regional_comp": 0.0001450694107916206,
+   "mean": -4.533391984296031e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00032542660483159125,
+   "held_combo": -0.00033628687378950417,
+   "regional_comp": 0.0011118485126644373,
+   "mean": 0.00015004501134778062,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -9.7043885034509e-05,
+   "held_combo": 1.88801914191572e-05,
+   "regional_comp": 0.00014185544569045305,
+   "mean": 2.123058402503375e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.0003620439092628658,
+   "held_combo": -0.00176594452932477,
+   "regional_comp": 0.0020546894520521164,
+   "mean": 0.00021692961066340408,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00023060593230184168,
+   "held_combo": -0.000986458850093186,
+   "regional_comp": 0.00046454271068796515,
+   "mean": -0.0002508406905690208,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -9.812617645366117e-05,
+   "held_combo": -0.00029778617317788303,
+   "regional_comp": 0.00019215911743231118,
+   "mean": -6.7917744066411e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -4.831617115996778e-05,
+   "held_combo": -0.0001784916821634397,
+   "regional_comp": 0.00014011174789629877,
+   "mean": -2.8898701809036236e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -5.447474177344702e-05,
+   "held_combo": -0.0001848239335231483,
+   "regional_comp": 7.070443098200485e-05,
+   "mean": -5.619808143819682e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ],
+ "aux1sg": [
+  {
+   "held_family": 0.4445374608039856,
+   "held_combo": -0.012942337431013584,
+   "regional_comp": 0.3441561460494995,
+   "mean": 0.25858375647415716,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5166288018226624,
+   "held_combo": -0.012966751120984554,
+   "regional_comp": 0.34663769602775574,
+   "mean": 0.2834332489098112,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.45972660183906555,
+   "held_combo": -0.012966050766408443,
+   "regional_comp": 0.34443044662475586,
+   "mean": 0.2637303325658043,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.3233494162559509,
+   "held_combo": -0.011849215254187584,
+   "regional_comp": 0.34685710072517395,
+   "mean": 0.2194524339089791,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.43751007318496704,
+   "held_combo": -0.012453382834792137,
+   "regional_comp": 0.3434807360172272,
+   "mean": 0.25617914212246734,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4888933300971985,
+   "held_combo": -0.012704347260296345,
+   "regional_comp": 0.3464381694793701,
+   "mean": 0.27420905077209073,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4743962287902832,
+   "held_combo": -0.014230853877961636,
+   "regional_comp": 0.34499800205230713,
+   "mean": 0.2683877923215429,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.560022234916687,
+   "held_combo": -0.013194705359637737,
+   "regional_comp": 0.34567779302597046,
+   "mean": 0.29750177419433993,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5077272653579712,
+   "held_combo": -0.012358985841274261,
+   "regional_comp": 0.346829354763031,
+   "mean": 0.28073254475990933,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.44392743706703186,
+   "held_combo": -0.011633453890681267,
+   "regional_comp": 0.3455381393432617,
+   "mean": 0.2592773741732041,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ],
+ "aux1lr01": [
+  {
+   "held_family": 0.2601892054080963,
+   "held_combo": 0.0015390265034511685,
+   "regional_comp": 0.20446151494979858,
+   "mean": 0.15539658228711536,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.21141140162944794,
+   "held_combo": -0.008400793187320232,
+   "regional_comp": 0.2106243222951889,
+   "mean": 0.1378783102457722,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.021122392266988754,
+   "held_combo": -0.004440799355506897,
+   "regional_comp": 0.03140221908688545,
+   "mean": 0.016027937332789104,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.0005668523954227567,
+   "held_combo": -0.001966570969671011,
+   "regional_comp": 0.0023311928380280733,
+   "mean": 0.00031049142125993967,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -9.033970854943618e-05,
+   "held_combo": -0.0004627848684322089,
+   "regional_comp": 0.0001429335679858923,
+   "mean": -0.00013673033633191758,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -1.2712196621578187e-05,
+   "held_combo": -8.63990280777216e-05,
+   "regional_comp": 4.449629705050029e-05,
+   "mean": -1.8204975882933166e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00016852551198098809,
+   "held_combo": -0.0011568708578124642,
+   "regional_comp": 0.0007174073252826929,
+   "mean": -0.0002026630148369198,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -4.5698702706431504e-06,
+   "held_combo": -3.0490082281176e-05,
+   "regional_comp": -5.485089786816388e-07,
+   "mean": -1.1869487176833596e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -8.18173612060491e-06,
+   "held_combo": -4.4148724555270746e-05,
+   "regional_comp": 3.021980228368193e-05,
+   "mean": -7.370219464064576e-06,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.10665971040725708,
+   "held_combo": -0.00987499300390482,
+   "regional_comp": 0.1958940029144287,
+   "mean": 0.09755957343926032,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ]
+}

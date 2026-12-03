@@ -1,0 +1,166 @@
+{
+ "ppo": [
+  {
+   "held_family": 0.44699060916900635,
+   "held_combo": -0.01317722536623478,
+   "regional_comp": 0.34498029947280884,
+   "mean": 0.2595978944251935,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5235089063644409,
+   "held_combo": -0.01333321537822485,
+   "regional_comp": 0.3475165367126465,
+   "mean": 0.2858974092329542,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.460665225982666,
+   "held_combo": -0.016236500814557076,
+   "regional_comp": 0.34196722507476807,
+   "mean": 0.26213198341429234,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.38981449604034424,
+   "held_combo": -0.012859916314482689,
+   "regional_comp": 0.3456644117832184,
+   "mean": 0.24087299716969332,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.441447377204895,
+   "held_combo": -0.01456393487751484,
+   "regional_comp": 0.34478259086608887,
+   "mean": 0.25722201106448966,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.5014323592185974,
+   "held_combo": -0.011188279837369919,
+   "regional_comp": 0.34595543146133423,
+   "mean": 0.2787331702808539,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4747466444969177,
+   "held_combo": -0.013286870904266834,
+   "regional_comp": 0.345367431640625,
+   "mean": 0.2689424017444253,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.584982693195343,
+   "held_combo": -0.012075087986886501,
+   "regional_comp": 0.3475427031517029,
+   "mean": 0.3068167694533865,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4467637240886688,
+   "held_combo": -0.011324695311486721,
+   "regional_comp": 0.3475753962993622,
+   "mean": 0.2610048083588481,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.4992787539958954,
+   "held_combo": -0.011869085021317005,
+   "regional_comp": 0.34678924083709717,
+   "mean": 0.27806630327055853,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ],
+ "aux1": [
+  {
+   "held_family": -0.00016780395526438951,
+   "held_combo": -0.0009873568778857589,
+   "regional_comp": 0.00024922238662838936,
+   "mean": -0.0003019794821739197,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00015799893299117684,
+   "held_combo": -0.0005149153294041753,
+   "regional_comp": 0.00017965860024560243,
+   "mean": -0.00016441855404991657,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": 0.004668599925935268,
+   "held_combo": -0.001888900063931942,
+   "regional_comp": 0.0009401689167134464,
+   "mean": 0.0012399562595722575,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0006199506460689008,
+   "held_combo": -0.002455253154039383,
+   "regional_comp": 0.0009885707404464483,
+   "mean": -0.0006955443532206118,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00020349542319308966,
+   "held_combo": -0.0006301857647486031,
+   "regional_comp": 0.00019670659094117582,
+   "mean": -0.00021232486566683897,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0004349523223936558,
+   "held_combo": -0.0018647786928340793,
+   "regional_comp": 0.0006517937872558832,
+   "mean": -0.0005493124093239506,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0002759743947535753,
+   "held_combo": -0.0013723837910220027,
+   "regional_comp": 0.0005724873044528067,
+   "mean": -0.00035862362710759044,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.0004169550375081599,
+   "held_combo": -0.0015719598159193993,
+   "regional_comp": 0.0007977477507665753,
+   "mean": -0.0003970557008869946,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -6.49130015517585e-05,
+   "held_combo": -0.000279433123068884,
+   "regional_comp": 0.00011805125541286543,
+   "mean": -7.543162306925903e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  },
+  {
+   "held_family": -0.00019335812248755246,
+   "held_combo": -0.0005452229524962604,
+   "regional_comp": 0.0004848169628530741,
+   "mean": -8.458803737691294e-05,
+   "probe_held_family": NaN,
+   "probe_held_combo": NaN
+  }
+ ]
+}
